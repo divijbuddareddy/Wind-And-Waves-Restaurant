@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wind & Waves Restaurant | Bhopal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--ocean:#003566;
+--wave:#0077B6;
+--aqua:#00B4D8;
+--sand:#F5E6CA;
+--sun:#FFB703;
+--white:#ffffff;
+--dark:#081421;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Manrope',sans-serif;
+background:#f9fcff;
+overflow-x:hidden;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* NAVIGATION */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+padding:22px 8%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(255,255,255,.92);
+
+backdrop-filter:blur(18px);
+
+z-index:9999;
+}
+
+.logo{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:42px;
+
+font-weight:700;
+
+color:var(--ocean);
+
+}
+
+.nav-links{
+
+display:flex;
+
+gap:35px;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+font-weight:600;
+
+color:#222;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+position:relative;
+
+overflow:hidden;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+.hero img{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+filter:brightness(.55);
+
+}
+
+.hero-overlay{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+background:
+linear-gradient(
+rgba(0,53,102,.25),
+rgba(0,53,102,.75)
+);
+
+}
+
+/* WAVES */
+
+.wave{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:200%;
+
+height:180px;
+
+background:url('https://svgshare.com/i/16fY.svg');
+
+background-size:cover;
+
+animation:waveMove 18s linear infinite;
+
+opacity:.9;
+
+}
+
+.wave2{
+
+bottom:-25px;
+
+opacity:.5;
+
+animation-duration:28s;
+
+}
+
+@keyframes waveMove{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:5;
+
+max-width:950px;
+
+padding:20px;
+
+color:white;
+
+}
+
+.hero-tag{
+
+display:inline-block;
+
+padding:12px 26px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+border-radius:50px;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:130px;
+
+line-height:.9;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:2;
+
+max-width:750px;
+
+margin:auto;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+padding:18px 36px;
+
+background:var(--sun);
+
+color:#111;
+
+text-decoration:none;
+
+font-weight:700;
+
+border-radius:60px;
+
+}
+
+.btn-outline{
+
+padding:18px 36px;
+
+border:2px solid white;
+
+color:white;
+
+text-decoration:none;
+
+font-weight:700;
+
+border-radius:60px;
+
+}
+
+/* OCEAN STATS */
+
+.ocean-strip{
+
+background:var(--ocean);
+
+padding:45px;
+
+display:flex;
+
+justify-content:center;
+
+gap:90px;
+
+flex-wrap:wrap;
+
+color:white;
+
+}
+
+.ocean-card{
+
+text-align:center;
+
+}
+
+.ocean-card h2{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:55px;
+
+color:var(--sun);
+
+}
+
+/* SECTION */
+
+.section{
+
+padding:120px 8%;
+
+}
+
+/* DECK */
+
+.deck{
+
+display:grid;
+
+grid-template-columns:55% 45%;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.deck-image{
+
+height:700px;
+
+border-radius:40px;
+
+overflow:hidden;
+
+}
+
+.deck-image img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+.deck-content h5{
+
+letter-spacing:3px;
+
+color:var(--wave);
+
+margin-bottom:10px;
+
+}
+
+.deck-content h2{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:80px;
+
+line-height:1;
+
+color:var(--ocean);
+
+margin-bottom:25px;
+
+}
+
+.deck-content p{
+
+line-height:2;
+
+color:#555;
+
+margin-bottom:20px;
+
+}
+
+.quote-box{
+
+padding:30px;
+
+background:white;
+
+border-radius:25px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+border-left:5px solid var(--sun);
+
+}
+
+/* SUNSET GALLERY */
+
+.gallery-title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.gallery-title h2{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:75px;
+
+color:var(--ocean);
+
+}
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:25px;
+
+}
+
+.gallery-main{
+
+height:600px;
+
+overflow:hidden;
+
+border-radius:40px;
+
+}
+
+.gallery-main img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+.gallery-side{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.gallery-card{
+
+background:white;
+
+padding:35px;
+
+border-radius:30px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.gallery-card h3{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:38px;
+
+color:var(--ocean);
+
+margin-bottom:10px;
+
+}
+
+.gallery-card p{
+
+line-height:1.9;
+
+color:#666;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+.deck{
+grid-template-columns:1fr;
+}
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:80px;
+}
+
+}
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.deck-content h2{
+font-size:45px;
+}
+
+.gallery-title h2{
+font-size:45px;
+}
+
+.deck-image{
+height:450px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Wind & Waves
+</div>
+
+<div class="nav-links">
+
+<a href="#home">Home</a>
+<a href="#deck">About</a>
+<a href="#gallery">Experience</a>
+<a href="#menu">Menu</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800&auto=format&fit=crop">
+
+<div class="hero-overlay"></div>
+
+<div class="wave"></div>
+<div class="wave wave2"></div>
+
+<div class="hero-content">
+
+<div class="hero-tag">
+LAKE VIEW DINING • BHOPAL
+</div>
+
+<h1>
+Wind & Waves
+</h1>
+
+<p>
+A lakeside dining destination where breathtaking views,
+multi-cuisine delicacies and unforgettable evenings come together.
+Experience the perfect blend of food, ambience and nature.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn-primary">
+Explore Menu
+</a>
+
+<a href="tel:07552661523" class="btn-outline">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<div class="ocean-strip">
+
+<div class="ocean-card">
+<h2>100+</h2>
+<p>Menu Items</p>
+</div>
+
+<div class="ocean-card">
+<h2>Lake</h2>
+<p>View Dining</p>
+</div>
+
+<div class="ocean-card">
+<h2>Multi</h2>
+<p>Cuisine</p>
+</div>
+
+<div class="ocean-card">
+<h2>Bhopal</h2>
+<p>Destination</p>
+</div>
+
+</div>
+
+<!-- WAVE DECK -->
+
+<section class="section" id="deck">
+
+<div class="deck">
+
+<div class="deck-image">
+
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1800&auto=format&fit=crop">
+
+</div>
+
+<div class="deck-content">
+
+<h5>WELCOME ABOARD</h5>
+
+<h2>
+THE PERFECT
+LAKESIDE ESCAPE
+</h2>
+
+<p>
+Located near the iconic Upper Lake of Bhopal, Wind & Waves
+offers a unique dining atmosphere with spectacular views,
+fresh cuisine and memorable experiences.
+</p>
+
+<p>
+From Chinese delicacies and Indian classics to pizzas,
+burgers, desserts and refreshing beverages,
+every dish is prepared to complement the beautiful surroundings.
+</p>
+
+<div class="quote-box">
+
+🌊 "Every meal tastes better with a view of the water."
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SUNSET GALLERY -->
+
+<section class="section" id="gallery">
+
+<div class="gallery-title">
+
+<h2>
+Sunset Dining Gallery
+</h2>
+
+</div>
+
+<div class="gallery-grid">
+
+<div class="gallery-main">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800&auto=format&fit=crop">
+
+</div>
+
+<div class="gallery-side">
+
+<div class="gallery-card">
+
+<h3>Chef's Harbour</h3>
+
+<p>
+Signature dishes crafted with fresh ingredients and authentic flavors.
+</p>
+
+</div>
+
+<div class="gallery-card">
+
+<h3>Lake View Lounge</h3>
+
+<p>
+Enjoy beautiful sunsets while savoring your favorite meals.
+</p>
+
+</div>
+
+<div class="gallery-card">
+
+<h3>Tides of Flavor</h3>
+
+<p>
+Indian, Chinese, Continental and café favorites under one roof.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 2 STARTS HERE -->
+<section class="section" id="menu">
+
+<div class="gallery-title">
+
+<h2>
+TIDES OF FLAVOUR
+</h2>
+
+<p style="
+max-width:850px;
+margin:auto;
+margin-top:15px;
+color:#666;
+line-height:2;
+text-align:center;
+">
+Explore a sea of flavors featuring Indian classics, Chinese specialties,
+pizzas, burgers, noodles, desserts and refreshing beverages.
+</p>
+
+</div>
+
+<!-- SEARCH BAR -->
+
+<div class="menu-search">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search biryani, noodles, pizza, burger..."
+>
+
+</div>
+
+<!-- CHINESE BAY -->
+
+<div class="wave-section">
+
+<div class="wave-left">
+
+<span class="wave-number">
+01
+</span>
+
+<h2>
+CHINESE BAY
+</h2>
+
+<p>
+A collection of flavorful Chinese favorites and wok-tossed specialties.
+</p>
+
+</div>
+
+<div class="wave-right">
+
+<div class="menu-item">
+<h3>Veg Hakka Noodles</h3>
+<span>₹180</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Hakka Noodles</h3>
+<span>₹220</span>
+</div>
+
+<div class="menu-item">
+<h3>Veg Fried Rice</h3>
+<span>₹190</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Fried Rice</h3>
+<span>₹240</span>
+</div>
+
+<div class="menu-item">
+<h3>Chilli Paneer</h3>
+<span>₹260</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Chilli</h3>
+<span>₹290</span>
+</div>
+
+<div class="menu-item">
+<h3>Manchurian Dry</h3>
+<span>₹250</span>
+</div>
+
+<div class="menu-item">
+<h3>Schezwan Noodles</h3>
+<span>₹220</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- FEATURE IMAGE -->
+
+<div class="food-banner">
+
+<img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1800&auto=format&fit=crop">
+
+<div class="food-overlay">
+
+<h2>
+Chef's Harbour
+</h2>
+
+</div>
+
+</div>
+
+<!-- INDIAN DELIGHTS -->
+
+<div class="wave-section">
+
+<div class="wave-left">
+
+<span class="wave-number">
+02
+</span>
+
+<h2>
+INDIAN DELIGHTS
+</h2>
+
+<p>
+Traditional curries and flavorful Indian specialties.
+</p>
+
+</div>
+
+<div class="wave-right">
+
+<div class="menu-item">
+<h3>Dal Tadka</h3>
+<span>₹180</span>
+</div>
+
+<div class="menu-item">
+<h3>Dal Fry</h3>
+<span>₹190</span>
+</div>
+
+<div class="menu-item">
+<h3>Paneer Butter Masala</h3>
+<span>₹280</span>
+</div>
+
+<div class="menu-item">
+<h3>Kadai Paneer</h3>
+<span>₹290</span>
+</div>
+
+<div class="menu-item">
+<h3>Shahi Paneer</h3>
+<span>₹290</span>
+</div>
+
+<div class="menu-item">
+<h3>Mix Veg</h3>
+<span>₹250</span>
+</div>
+
+<div class="menu-item">
+<h3>Veg Kolhapuri</h3>
+<span>₹280</span>
+</div>
+
+<div class="menu-item">
+<h3>Malai Kofta</h3>
+<span>₹290</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- BIRYANI COVE -->
+
+<div class="wave-section">
+
+<div class="wave-left">
+
+<span class="wave-number">
+03
+</span>
+
+<h2>
+BIRYANI COVE
+</h2>
+
+<p>
+Aromatic rice dishes prepared with traditional spices.
+</p>
+
+</div>
+
+<div class="wave-right">
+
+<div class="menu-item">
+<h3>Veg Biryani</h3>
+<span>₹240</span>
+</div>
+
+<div class="menu-item">
+<h3>Paneer Biryani</h3>
+<span>₹280</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Biryani</h3>
+<span>₹320</span>
+</div>
+
+<div class="menu-item">
+<h3>Mutton Biryani</h3>
+<span>₹380</span>
+</div>
+
+<div class="menu-item">
+<h3>Jeera Rice</h3>
+<span>₹140</span>
+</div>
+
+<div class="menu-item">
+<h3>Steam Rice</h3>
+<span>₹120</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- PIZZA & BURGER DECK -->
+
+<div class="food-banner">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1800&auto=format&fit=crop">
+
+<div class="food-overlay">
+
+<h2>
+Pizza & Burger Deck
+</h2>
+
+</div>
+
+</div>
+
+<div class="wave-section">
+
+<div class="wave-left">
+
+<span class="wave-number">
+04
+</span>
+
+<h2>
+FAST FOOD PIER
+</h2>
+
+<p>
+Crispy burgers, cheesy pizzas and café favorites.
+</p>
+
+</div>
+
+<div class="wave-right">
+
+<div class="menu-item">
+<h3>Margherita Pizza</h3>
+<span>₹220</span>
+</div>
+
+<div class="menu-item">
+<h3>Veg Loaded Pizza</h3>
+<span>₹280</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Pizza</h3>
+<span>₹320</span>
+</div>
+
+<div class="menu-item">
+<h3>Veg Burger</h3>
+<span>₹120</span>
+</div>
+
+<div class="menu-item">
+<h3>Cheese Burger</h3>
+<span>₹160</span>
+</div>
+
+<div class="menu-item">
+<h3>Chicken Burger</h3>
+<span>₹190</span>
+</div>
+
+<div class="menu-item">
+<h3>French Fries</h3>
+<span>₹120</span>
+</div>
+
+<div class="menu-item">
+<h3>Cheese Fries</h3>
+<span>₹160</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.menu-search{
+max-width:750px;
+margin:0 auto 90px;
+}
+
+.menu-search input{
+width:100%;
+padding:22px;
+border:none;
+outline:none;
+background:white;
+border-radius:60px;
+font-size:16px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.wave-section{
+display:grid;
+grid-template-columns:30% 70%;
+gap:40px;
+margin-bottom:120px;
+}
+
+.wave-number{
+font-family:'Cormorant Garamond',serif;
+font-size:90px;
+color:var(--sun);
+display:block;
+margin-bottom:10px;
+}
+
+.wave-left h2{
+font-family:'Cormorant Garamond',serif;
+font-size:60px;
+color:var(--ocean);
+margin-bottom:15px;
+}
+
+.wave-left p{
+line-height:2;
+color:#666;
+}
+
+.wave-right{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.menu-item{
+background:white;
+padding:24px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.menu-item:hover{
+transform:translateY(-8px);
+}
+
+.menu-item span{
+font-weight:700;
+font-size:20px;
+color:var(--wave);
+}
+
+.food-banner{
+height:450px;
+overflow:hidden;
+border-radius:40px;
+position:relative;
+margin-bottom:120px;
+}
+
+.food-banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.food-overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:40px;
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.85)
+);
+}
+
+.food-overlay h2{
+font-family:'Cormorant Garamond',serif;
+font-size:70px;
+color:white;
+}
+
+@media(max-width:1000px){
+
+.wave-section{
+grid-template-columns:1fr;
+}
+
+.wave-right{
+grid-template-columns:1fr;
+}
+
+.wave-left h2{
+font-size:40px;
+}
+
+.food-overlay h2{
+font-size:42px;
+}
+
+}
+
+</style>
+
+<!-- PART 3 STARTS HERE -->
+<section class="section" id="contact">
+
+<div class="gallery-title">
+
+<h2>
+LIGHTHOUSE RESERVATION LOUNGE
+</h2>
+
+<p style="
+max-width:850px;
+margin:auto;
+margin-top:15px;
+color:#666;
+line-height:2;
+text-align:center;
+">
+Reserve your table and enjoy a memorable dining experience overlooking
+the beautiful Upper Lake of Bhopal.
+</p>
+
+</div>
+
+<div class="lighthouse-layout">
+
+<div class="lighthouse-card">
+
+<div class="lighthouse-tag">
+
+🌊 WIND & WAVES RESTAURANT
+
+</div>
+
+<h2>
+
+DINE BY THE LAKE
+
+</h2>
+
+<p>
+
+Enjoy breathtaking lake views, delicious multi-cuisine dishes,
+family gatherings, celebrations and unforgettable sunsets.
+
+</p>
+
+<div class="contact-box">
+
+<div class="contact-item">
+
+<h4>📍 Address</h4>
+
+<p>
+69RJ+M7F, Lake View Road,<br>
+Near Cafe Coffee Day,<br>
+Shymala Hills,<br>
+Bhopal, Madhya Pradesh 462002
+</p>
+
+</div>
+
+<div class="contact-item">
+
+<h4>📞 Phone Number</h4>
+
+<p>
+07552661523
+</p>
+
+</div>
+
+<div class="contact-item">
+
+<h4>🍽️ Cuisine</h4>
+
+<p>
+Indian • Chinese • Pizza • Burgers • Noodles • Desserts
+</p>
+
+</div>
+
+<div class="contact-item">
+
+<h4>🌅 Experience</h4>
+
+<p>
+Lake View Dining • Family Restaurant • Sunset Ambience
+</p>
+
+</div>
+
+</div>
+
+<div class="button-area">
+
+<a
+href="tel:07552661523"
+class="call-btn">
+
+Call Now
+
+</a>
+
+<a
+href="https://wa.me/917552661523"
+target="_blank"
+class="whatsapp-btn">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+<div class="lighthouse-image">
+
+<img
+src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1800&auto=format&fit=crop"
+alt="Wind And Waves Restaurant">
+
+<div class="lake-overlay">
+
+<h3>
+BHOPAL'S LAKESIDE DINING DESTINATION
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MAP -->
+
+<div class="map-section">
+
+<h2>
+FIND US
+</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=Shymala%20Hills%20Bhopal&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-logo">
+
+Wind & Waves
+
+</div>
+
+<p class="footer-subtitle">
+
+Lake View Restaurant • Bhopal
+
+</p>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+<a href="#deck">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+<div class="footer-copy">
+
+© 2025 Wind & Waves Restaurant.
+All Rights Reserved.
+
+</div>
+
+</footer>
+
+<!-- FLOATING BUTTONS -->
+
+<a
+href="https://wa.me/917552661523"
+target="_blank"
+class="floating-whatsapp">
+
+💬
+
+</a>
+
+<a
+href="tel:07552661523"
+class="floating-call">
+
+📞
+
+</a>
+
+<style>
+
+/* LIGHTHOUSE SECTION */
+
+.lighthouse-layout{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+margin-top:50px;
+
+}
+
+.lighthouse-card{
+
+background:white;
+
+padding:60px;
+
+border-radius:35px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+}
+
+.lighthouse-tag{
+
+display:inline-block;
+
+padding:12px 22px;
+
+background:#eaf7ff;
+
+color:var(--ocean);
+
+border-radius:50px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.lighthouse-card h2{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:65px;
+
+line-height:1;
+
+color:var(--ocean);
+
+margin-bottom:20px;
+
+}
+
+.lighthouse-card p{
+
+line-height:2;
+
+color:#666;
+
+margin-bottom:20px;
+
+}
+
+.contact-box{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+margin-top:25px;
+
+}
+
+.contact-item{
+
+background:#f6fbff;
+
+padding:18px;
+
+border-radius:18px;
+
+}
+
+.contact-item h4{
+
+color:var(--wave);
+
+margin-bottom:8px;
+
+}
+
+.button-area{
+
+display:flex;
+
+gap:15px;
+
+margin-top:30px;
+
+flex-wrap:wrap;
+
+}
+
+.call-btn{
+
+padding:16px 32px;
+
+background:var(--ocean);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:700;
+
+}
+
+.whatsapp-btn{
+
+padding:16px 32px;
+
+background:#25D366;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:700;
+
+}
+
+/* IMAGE */
+
+.lighthouse-image{
+
+height:750px;
+
+border-radius:35px;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.lighthouse-image img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.lake-overlay{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+padding:40px;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.85)
+);
+
+}
+
+.lake-overlay h3{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:45px;
+
+color:white;
+
+}
+
+/* MAP */
+
+.map-section{
+
+margin-top:120px;
+
+}
+
+.map-section h2{
+
+text-align:center;
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:70px;
+
+color:var(--ocean);
+
+margin-bottom:30px;
+
+}
+
+.map-section iframe{
+
+width:100%;
+
+height:500px;
+
+border:none;
+
+border-radius:35px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+margin-top:120px;
+
+background:var(--ocean);
+
+padding:100px 8%;
+
+text-align:center;
+
+color:white;
+
+}
+
+.footer-logo{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:80px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+.footer-subtitle{
+
+opacity:.9;
+
+margin-bottom:35px;
+
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+gap:35px;
+
+flex-wrap:wrap;
+
+margin-bottom:30px;
+
+}
+
+.footer-links a{
+
+text-decoration:none;
+
+color:white;
+
+}
+
+.footer-copy{
+
+opacity:.75;
+
+}
+
+/* FLOATING BUTTONS */
+
+.floating-whatsapp{
+
+position:fixed;
+
+right:25px;
+
+bottom:110px;
+
+width:75px;
+
+height:75px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(37,211,102,.35);
+
+animation:floatBtn 2s infinite;
+
+}
+
+.floating-call{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:75px;
+
+height:75px;
+
+background:var(--sun);
+
+color:black;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(255,183,3,.35);
+
+animation:floatBtn 2s infinite .5s;
+
+}
+
+@keyframes floatBtn{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+}
+
+/* SEARCH */
+
+<script>
+
+const searchInput=document.getElementById('searchInput');
+
+if(searchInput){
+
+searchInput.addEventListener('keyup',()=>{
+
+const value=searchInput.value.toLowerCase();
+
+document.querySelectorAll('.menu-item').forEach(item=>{
+
+const text=item.innerText.toLowerCase();
+
+item.style.display=text.includes(value)?'flex':'none';
+
+});
+
+});
+
+}
+
+</script>
+
+@media(max-width:1100px){
+
+.lighthouse-layout{
+grid-template-columns:1fr;
+}
+
+.lighthouse-image{
+height:450px;
+}
+
+.lighthouse-card h2{
+font-size:45px;
+}
+
+.footer-logo{
+font-size:55px;
+}
+
+}
+
+</style>
+
+</body>
+</html>
